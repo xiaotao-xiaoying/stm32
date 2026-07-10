@@ -1,0 +1,27 @@
+# Keil generated files
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.d
+*.crf
+*.o
+*.lst
+*.map
+*.htm
+*.axf
+*.hex
+*.bin
+*.lnp
+*.sct
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
